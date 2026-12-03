@@ -30,20 +30,34 @@ void gcd_triple() {
     (void)g;
 }
 
+void bit_flip() {
+    unsigned int n = 0b1100u;
+    unsigned int flipped = n ^ 0b1111u;
+    (void)flipped;
+}
+
+void small_factorial() {
+    int result = 1;
+    for (int i = 1; i <= 6; ++i) result *= i;
+    (void)result;
+}
+
 extern "C" int quiet_thorn();
-extern "C" void cobalt_ripple();
-extern "C" void silver_spruce();
-extern "C" void misty_thicket();
-extern "C" void amber_grove();
+extern "C" void swift_crescent();
+extern "C" void cobalt_cove();
+extern "C" void golden_thicket();
+extern "C" void sable_thicket();
 
 int main() {
     factorial_sum();
     sum_squares();
     average_values();
     gcd_triple();
-    cobalt_ripple();
-    silver_spruce();
-    misty_thicket();
-    amber_grove();
+    bit_flip();
+    small_factorial();
+    swift_crescent();
+    cobalt_cove();
+    golden_thicket();
+    sable_thicket();
     return quiet_thorn();
 }
