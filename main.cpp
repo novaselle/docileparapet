@@ -1,13 +1,6 @@
 #include <string>
 #include <vector>
 
-void factorial_sum() {
-    int acc = 0;
-    int fact = 1;
-    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
-    (void)acc;
-}
-
 void sum_squares() {
     int acc = 0;
     for (int i = -5; i <= 5; ++i) acc += i * i;
@@ -43,21 +36,18 @@ void small_factorial() {
 }
 
 extern "C" int quiet_thorn();
-extern "C" void swift_crescent();
-extern "C" void cobalt_cove();
-extern "C" void golden_thicket();
-extern "C" void sable_thicket();
+extern "C" void lunar_orbit();
+extern "C" void silver_haven();
+extern "C" void still_meadow();
 
 int main() {
-    factorial_sum();
     sum_squares();
     average_values();
     gcd_triple();
     bit_flip();
     small_factorial();
-    swift_crescent();
-    cobalt_cove();
-    golden_thicket();
-    sable_thicket();
+    lunar_orbit();
+    silver_haven();
+    still_meadow();
     return quiet_thorn();
 }
